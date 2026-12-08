@@ -2,7 +2,7 @@
 
 ## Cel
 
-Jedna osoba może szybko zapisac krótkie notatki i wracać do nich po ponownym uruchomieniu programu. Notatnik musi zachować dane w czytelnym formacie i niczym nie wymagać od użytkownika poza lokalnym komputerem.
+Jedna osoba może szybko zapisywać krótkie notatki i wracać do nich po ponownym uruchomieniu programu. Notatnik musi zachować dane w czytelnym formacie i niczym nie wymagać od użytkownika poza lokalnym komputerem.
 
 ## Dla kogo
 
